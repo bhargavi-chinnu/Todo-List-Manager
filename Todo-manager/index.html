@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Task Manager</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body class="light-theme blue">
+
+<div class="app">
+    <header>
+        <h1>🧠 Smart Task Manager</h1>
+
+        <div class="controls">
+            <button id="themeToggle">🌙</button>
+
+            <select id="colorTheme">
+                <option value="blue">Blue</option>
+                <option value="purple">Purple</option>
+                <option value="green">Green</option>
+                <option value="sunset">Sunset</option>
+                <option value="forest">Forest</option>
+                <option value="ocean">Ocean</option>
+                <option value="mountain">Mountain</option>
+                <option value="night">Night</option>
+            </select>
+        </div>
+    </header>
+
+    <section class="task-input">
+        <input type="text" id="taskInput" placeholder="Enter task">
+
+        <select id="priority">
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select>
+
+        <select id="category">
+            <option value="Work">Work</option>
+            <option value="Personal">Personal</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <input type="datetime-local" id="dueDate">
+
+        <button id="addTask">Add Task</button>
+    </section>
+
+    <section class="filters">
+        <input type="text" id="searchInput" placeholder="Search...">
+
+        <select id="filterStatus">
+            <option value="all">All</option>
+            <option value="pending">Pending</option>
+            <option value="completed">Completed</option>
+        </select>
+
+        <select id="sortBy">
+            <option value="none">No Sort</option>
+            <option value="priority">Priority</option>
+            <option value="dueDate">Due Date</option>
+            <option value="added">Date Added</option>
+        </select>
+
+        <button id="markAllComplete">Mark All Pending Complete</button>
+
+        <button id="clearCompleted">Clear Completed</button>
+    </section>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

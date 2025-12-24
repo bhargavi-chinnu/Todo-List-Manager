@@ -1,0 +1,80 @@
+/* =========================
+   BASE THEMES
+========================= */
+
+/* Light Theme */
+.light-theme {
+    --bg: #f4f6f8;
+    --card: #ffffff;
+    --text: #222;
+    --task: #f0f0f0;
+    --primary: #28a745;
+}
+
+/* Dark Theme */
+.dark-theme {
+    --bg: #121212;
+    --card: #1e1e1e;
+    --text: #ffffff;
+    --task: #2a2a2a;
+    --primary: #28a745;
+}
+
+/* =========================
+   COLOR THEMES (SOLID)
+========================= */
+
+body.blue {
+    --primary: #007bff;
+}
+
+body.purple {
+    --primary: #6f42c1;
+}
+
+body.green {
+    --primary: #28a745;
+}
+
+/* =========================
+   GRADIENT COLOR THEMES
+   (Only background changes)
+========================= */
+
+body.sunset {
+    --primary: #ff7e5f;
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+}
+
+body.forest {
+    --primary: #228b22;
+    background: linear-gradient(135deg, #228b22, #32cd32);
+}
+
+body.ocean {
+    --primary: #1e90ff;
+    background: linear-gradient(135deg, #1e90ff, #00bfff);
+}
+
+body.mountain {
+    --primary: #708090;
+    background: linear-gradient(135deg, #708090, #a9a9a9);
+}
+
+body.night {
+    --primary: #2c3e50;
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+}
+
+/* =========================
+   SAFETY OVERRIDES
+========================= */
+
+/* Keep app readable on gradients */
+body.sunset .app,
+body.forest .app,
+body.ocean .app,
+body.mountain .app,
+body.night .app {
+    background: var(--card);
+}

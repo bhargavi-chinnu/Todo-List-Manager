@@ -1,0 +1,63 @@
+/* Task appear animation */
+.task {
+    animation: slideIn 0.3s ease;
+}
+
+/* Slide in effect */
+@keyframes slideIn {
+    from {
+        transform: translateY(12px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Hover effect on task */
+.task:hover {
+    transform: scale(1.01);
+    transition: transform 0.2s ease;
+}
+
+/* Button hover animation */
+.task button:hover {
+    transform: scale(1.1);
+    transition: transform 0.2s ease;
+}
+
+/* Checkbox animation */
+.task input[type="checkbox"] {
+    transition: transform 0.2s ease;
+}
+
+.task input[type="checkbox"]:checked {
+    transform: scale(1.2);
+}
+
+/* Completed task fade */
+.task.done {
+    animation: fadeDone 0.3s ease;
+}
+
+@keyframes fadeDone {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0.6;
+    }
+}
+
+/* Delete animation (optional – visual only) */
+.task.removing {
+    animation: slideOut 0.25s ease forwards;
+}
+
+@keyframes slideOut {
+    to {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+}

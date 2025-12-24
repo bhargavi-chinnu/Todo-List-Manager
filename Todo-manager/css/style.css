@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--bg) url('https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') no-repeat center center fixed;
+    background-size: cover;
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* App Container */
+.app {
+    width: 100%;
+    max-width: 700px;
+    min-height: 80vh;
+    background: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+}
+
+/* Task Input */
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.task-input input,
+.task-input select,
+.task-input button {
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.task-input input[type="text"] {
+    flex: 2;
+    min-width: 200px;
+}
+
+.task-input select {
+    flex: 1;
+    min-width: 90px;
+}
+
+.task-input input[type="datetime-local"] {
+    flex: 1;
+    min-width: 130px;
+}
+
+.task-input button {
+    cursor: pointer;
+    background: var(--primary);
+    color: white;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filters input {
+    flex: 1;
+    min-width: 150px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.filters select,
+.filters button {
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.filters button {
+    background: #dc3545;
+    color: white;
+}
+
+#markAllComplete {
+    background: #007bff;
+}
+
+/* Task List */
+ul {
+    list-style: none;
+}
+
+.task {
+    background: var(--task);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 70px;
+    border-left: 5px solid transparent;
+}
+
+.task.high,
+.task.medium,
+.task.low {
+    border-left-color: #000;
+}
+
+.task strong {
+    font-size: 1.1em;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.task small {
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* Completed task (FIXED: matches JS) */
+.task.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Task text */
+.task strong {
+    display: block;
+}
+
+/* Small info text */
+.task small {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+/* Checkbox */
+.task input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+/* Buttons */
+.task button {
+    background: red;
+    border: none;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Priority Indicators */
+.task.high {
+    border-left: 5px solid #dc3545;
+}
+
+.task.medium {
+    border-left: 5px solid #ffc107;
+}
+
+.task.low {
+    border-left: 5px solid #28a745;
+}
+
+/* Editable text */
+.task strong[contenteditable="true"] {
+    outline: none;
+    cursor: text;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .task {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .controls {
+        flex-direction: column;
+    }
+}
